@@ -3,7 +3,7 @@
 
 package:
   name: r-rlrsim
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f76b60eb0893b0afc4079d1e8a857fcf78e436b00800f6663ea2ba25dc2863f5
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
